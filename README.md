@@ -76,3 +76,4 @@ Key 25: IDMMN XPTME
 - Works with   uppercase English letters (A–Z)   only  
 - Spaces and symbols remain unchanged  
 - Key must be between 1 and 25 (due to 26-letter rotation logic)
+
